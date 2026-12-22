@@ -1,0 +1,6 @@
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+onnxruntime-directml==1.22.0
+cv2-enumerate-cameras==1.2.2
+PySide6-Essentials==6.8.3
+shiboken6==6.8.3

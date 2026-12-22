@@ -1,0 +1,38 @@
+光映本地版 1.0  |  组件来源
+
+本地应用源码为 studio.py、visuals.py、engine.py、stream.py。小型 Windows 启动器
+使用系统 .NET Framework 启动目录中的独立 Python 环境。下列网址只供核对来源，
+运行程序时无需访问。模型的授权独立于代码的授权。
+
+模型
+InsightFace 官方说明 https://github.com/deepinsight/insightface#license
+预训练模型限非商业研究。InSwapper 商业授权咨询 contact@insightface.ai
+人脸识别模型授权咨询 recognition-oss-pack@insightface.ai
+取得模型的公开发布页 https://github.com/facefusion/facefusion-assets/releases/tag/models-3.0.0
+三个 ONNX 文件已比对发布页所附 CRC32。projection.npy 是从换脸模型本身提取的
+投影矩阵，不来自用户照片。
+
+SHA-256
+scrfd_2.5g.onnx
+2C07342347CEF21A619C49DD5664FB8C09570AE9EDA5BFF3E385C11EAFC45ADA
+arcface_w600k_r50.onnx
+F1F79DC3B0B79A69F94799AF1FFFEBFF09FBD78FD96A275FD8F0CBBEA23270D1
+inswapper_128_fp16.onnx
+C4ECCCA86AD177586C85C28BF1A64A9D9ED237E283A15818D831F7FACFD3F420
+projection.npy
+CEE626BC81721D71C5D6CB1F76F830B9AE46F595514B0884DD8AE34785576764
+
+运行库
+Python 3.12.10 embeddable x64    https://www.python.org/downloads/release/python-31210/
+ONNX Runtime DirectML 1.22.0    https://github.com/microsoft/onnxruntime
+OpenCV headless 4.11.0.86       https://github.com/opencv/opencv-python
+NumPy 1.26.4                    https://numpy.org/
+cv2-enumerate-cameras 1.2.2     https://pypi.org/project/cv2-enumerate-cameras/1.2.2/
+PySide6 Essentials、shiboken6 6.8.3 和 Qt 6.8.3 以可替换的动态库形式使用。
+Qt for Python 源码 https://code.qt.io/cgit/pyside/pyside-setup.git/?h=v6.8.3
+Qt 源码 https://download.qt.io/archive/qt/6.8/6.8.3/single/
+LGPL v3 及相应 GPL v3 文本分别收录在下列两个文件中
+runtime\lib\cv2\LICENSE-3RD-PARTY.txt
+runtime\lib\numpy-1.26.4.dist-info\LICENSE.txt
+可按相应许可替换或调试这些动态库。各组件自身声明和第三方许可保留在 runtime、
+runtime\lib 的相关包及 .dist-info 目录中。
